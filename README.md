@@ -1,70 +1,57 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=A020F0&center=true&vCenter=true&width=435&lines=Hi+there+👋;I'm+Althaf+Husain;A+Passionate;Full+Stack+Developer;Always+Learning;New+Things" alt="Typing SVG" />
-</h1>
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Althaf Husain, Senior Software Engineer. C#, .NET, React and Python. Average response time of the APIs I re-architected went from 9 seconds to 1 second.">
+</p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=althafhsn&color=blueviolet" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/althafhsn?label=Followers&style=social" alt="GitHub Followers"/>
-  <img src="https://img.shields.io/github/stars/althafhsn?label=Stars&style=social" alt="GitHub Stars"/>
-</div>
+<p align="center">
+  <a href="https://althaf-protfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FFB547?style=for-the-badge&logo=vercel&logoColor=10202E" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/althafhsn/"><img src="https://img.shields.io/badge/LinkedIn-24425A?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:althafhsn.c@gmail.com"><img src="https://img.shields.io/badge/Email-24425A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-<h2 align="center">📊 GitHub Analytics</h2>
+I'm a full-stack engineer in Sri Lanka with around 4 years of experience. I build web applications, REST APIs and enterprise integrations, mostly in C# and .NET with React or Angular on the front end. I also write Python automation and put LLM features into production.
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=althafhsn&show_icons=true&theme=radical" alt="GitHub Stats"/>
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=althafhsn&layout=compact&theme=radical" alt="Top Languages"/>
-</div>
+- **Now:** Senior Software Engineer at INOAteam, where I mentor around 5 engineers
+- **Working with:** agentic AI and AWS
+- **Studying:** BEng (Hons) Software Engineering and an HND in Computing (Network Engineering)
+- **Open to:** open source and full-stack collaborations
 
-<h2 align="center">🛠️ Technologies & Tools</h2>
+## Results from my work
 
-<div align="center">
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/Sanity.io-F03E2F?style=for-the-badge&logo=sanity&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</div>
+| What I built | Before | After |
+| :-- | :-- | :-- |
+| REST APIs re-architected with queues, multi-threading and token refresh | 9s response | **1s response** |
+| Reconciliation engine that auto-matches 90% of records | 2 hours | **15 minutes** |
+| Python desktop app that checks Excel data against live APIs | 4 hours | **5 minutes** |
 
-<h2 align="center">🎓 About Me</h2>
+I also added LLM assistants to 5+ applications, which cut user support requests by **80%**.
 
-<div align="center">
-  <p>🎯 I'm currently working on <strong>Angular and .NET Core projects</strong></p>
-  <p>📚 I'm currently learning <strong>Advanced Backend Development & Database Management</strong></p>
-  <p>👯 I'm looking to collaborate on <strong>Open Source and Full-Stack Projects</strong></p>
-  <p>💬 Ask me about <strong>Angular, .NET Core, React, and Database Design</strong></p>
-</div>
+## Tech I use
 
-<h2 align="center">🏆 GitHub Trophies</h2>
+**Backend**<br>
+<img src="https://img.shields.io/badge/C%23-24425A?style=flat-square" alt="C#">
+<img src="https://img.shields.io/badge/.NET-24425A?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
+<img src="https://img.shields.io/badge/Python-24425A?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/FastAPI-24425A?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Node.js-24425A?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=althafhsn&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1" alt="GitHub Trophies"/>
-</div>
+**Frontend**<br>
+<img src="https://img.shields.io/badge/React-24425A?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Angular-24425A?style=flat-square&logo=angular&logoColor=white" alt="Angular">
+<img src="https://img.shields.io/badge/Next.js-24425A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/TypeScript-24425A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind_CSS-24425A?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
 
-<h2 align="center">📫 Connect with Me</h2>
+**Data**<br>
+<img src="https://img.shields.io/badge/SQL_Server-24425A?style=flat-square" alt="SQL Server">
+<img src="https://img.shields.io/badge/PostgreSQL-24425A?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MongoDB-24425A?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
 
-<div align="center">
-  <a href="mailto:althafhsn@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/althafhsn/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://x.com/Althafhsn_C?s=08">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/caderalthafhusain/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</div>
+**Cloud and AI**<br>
+<img src="https://img.shields.io/badge/Azure_DevOps-24425A?style=flat-square" alt="Azure DevOps">
+<img src="https://img.shields.io/badge/AWS-24425A?style=flat-square" alt="AWS">
+<img src="https://img.shields.io/badge/Docker-24425A?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/LLM_integration-24425A?style=flat-square" alt="LLM integration">
 
-<div align="center">
-  <h3>🐍 Contribution Graph</h3>
-  <img src="https://github.com/althafhsn/althafhsn/blob/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
-</div>
+## Say hello
+
+Ask me about .NET, Angular, React or database design. Email me at [althafhsn.c@gmail.com](mailto:althafhsn.c@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/althafhsn/), [X](https://x.com/Althafhsn_C) and [Instagram](https://www.instagram.com/caderalthafhusain/).
